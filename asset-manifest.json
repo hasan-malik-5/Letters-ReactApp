@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Letters-ReactApp/static/css/main.f855e6bc.css",
+    "main.js": "/Letters-ReactApp/static/js/main.df34feaa.js",
+    "static/js/453.e2d748fa.chunk.js": "/Letters-ReactApp/static/js/453.e2d748fa.chunk.js",
+    "index.html": "/Letters-ReactApp/index.html",
+    "main.f855e6bc.css.map": "/Letters-ReactApp/static/css/main.f855e6bc.css.map",
+    "main.df34feaa.js.map": "/Letters-ReactApp/static/js/main.df34feaa.js.map",
+    "453.e2d748fa.chunk.js.map": "/Letters-ReactApp/static/js/453.e2d748fa.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.df34feaa.js"
+  ]
+}
